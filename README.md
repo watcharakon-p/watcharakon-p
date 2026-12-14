@@ -12,7 +12,7 @@ const aboutMe = {
    'fullName' : 'watcharakon paleekan',
    'nickName' : 'Arm',
    'email' : 'watcharakonarm@gmail.com',
-   'phone' : '094-4694446',
+   'phone' : '***-***4446',
    'birthDay' : '1991-05-29',
    'jobRole' : 'Lead Developer',
    'company' : 'Pixilla'
